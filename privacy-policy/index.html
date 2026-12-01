@@ -47,6 +47,7 @@
     ]
   }
   </script>
+  <script src="/assets/js/analytics.js" defer></script>
 </head>
 <body>
   <div id="shared-header"></div>
@@ -61,7 +62,7 @@
         </nav>
         <span class="eyebrow">Legal Compliance</span>
         <h1>Privacy Policy</h1>
-        <p class="hero-subtitle">Last updated: October 06, 2026</p>
+        <p class="hero-subtitle">Last updated: December 01, 2026</p>
       </div>
     </section>
 
@@ -82,7 +83,7 @@
           <p>We only collect information directly provided by you or automatically collected during standard web interaction:</p>
           <ul>
             <li><strong>Inquiry Data:</strong> Your name, email address, telephone/WhatsApp number, service preferences, and project scope submitted through quote forms.</li>
-            <li><strong>Technical Analytics:</strong> Anonymized browser type, operating system, IP address, and pages visited collected via privacy-focused analytics to improve site performance.</li>
+            <li><strong>Technical Analytics (only if you allow it):</strong> browser type, operating system, approximate location, and pages visited, collected through Google Analytics after you tap &ldquo;Allow&rdquo; on the analytics bar, to improve the site. Google Analytics sets cookies whose names start with <code>_ga</code>.</li>
           </ul>
 
           <h2>3. Purpose of Processing</h2>
@@ -96,6 +97,12 @@
           <h2>4. Data Sharing & Third Parties</h2>
           <p>
             We do <strong>not</strong> sell, rent, or trade your personal information. Data may be shared with trusted infrastructure providers (such as secure cloud hosting and email service providers) strictly necessary to deliver our services.
+          </p>
+          <p>
+            <strong>Google Analytics.</strong> If you choose &ldquo;Allow&rdquo; on the analytics bar, Google LLC processes visit statistics for us under Google&rsquo;s data processing terms, on servers that may be outside India. We turned off Google signals and ad personalisation, send no name, email or user ID, and keep detailed analytics data for 2 months. If you choose &ldquo;No thanks&rdquo; or ignore the bar, Google Analytics is never loaded.
+            You can change your choice at any time:
+            <button type="button" onclick="window.ClevixConsent &amp;&amp; window.ClevixConsent.set('no'); this.textContent='Analytics turned off';" style="margin-left:6px;cursor:pointer;">Turn analytics off</button>
+            <button type="button" onclick="window.ClevixConsent &amp;&amp; window.ClevixConsent.set('yes'); this.textContent='Analytics allowed';" style="margin-left:6px;cursor:pointer;">Allow analytics</button>
           </p>
 
           <h2>5. Data Security</h2>
