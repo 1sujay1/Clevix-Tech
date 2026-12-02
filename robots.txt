@@ -7,6 +7,7 @@ User-agent: *
 Allow: /
 Disallow: /404
 Disallow: /404.html
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # Major Search Engine Crawlers
 User-agent: Googlebot
@@ -23,6 +24,76 @@ Allow: /
 
 User-agent: DuckDuckBot
 Allow: /
+
+# AI training crawlers and whole-site copiers: not allowed (search engines and AI search assistants still are)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: Timpibot
+Disallow: /
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: WebZIP
+Disallow: /
+
+User-agent: Teleport
+Disallow: /
+
+User-agent: TeleportPro
+Disallow: /
+
+User-agent: Offline Explorer
+Disallow: /
+
+User-agent: SiteSnagger
+Disallow: /
+
+User-agent: WebStripper
+Disallow: /
+
+User-agent: WebReaper
+Disallow: /
+
+User-agent: Wget
+Disallow: /
 
 # Sitemap Location
 Sitemap: https://clevixtech.com/sitemap.xml
