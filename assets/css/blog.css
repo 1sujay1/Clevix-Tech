@@ -1,0 +1,24 @@
+/* Blog pages (built by tools/build_blog.py) */
+.blog-body { max-width: 760px; color: #cbd5e1; font-size: 1.05rem; }
+.blog-body ol { list-style: decimal; margin: 0 0 1.6rem 1.8rem; }
+.blog-body strong { color: #fff; }
+.blog-body a, .blog-about a, .blog-more p a { color: var(--accent-cyan); text-decoration: underline; text-underline-offset: 3px; }
+.blog-body code { font-size: .9em; background: rgba(148,163,184,.14); padding: .15em .4em; border-radius: 6px; overflow-wrap: anywhere; }
+.blog-body blockquote { border-left: 4px solid var(--accent-primary); background: rgba(59,130,246,.1); margin: 0 0 1.6rem; padding: 1.1rem 1.3rem; border-radius: 0 12px 12px 0; }
+.blog-body blockquote p { margin: 0; }
+.blog-table { overflow-x: auto; margin: 0 0 1.8rem; border: 1px solid var(--border-subtle); border-radius: 12px; }
+.blog-table table { width: 100%; border-collapse: collapse; font-size: .97rem; }
+.blog-table th, .blog-table td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--border-subtle); vertical-align: top; }
+.blog-table th { color: #fff; background: rgba(59,130,246,.16); }
+.blog-table tr:last-child td { border-bottom: 0; }
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1.2rem; }
+.blog-card { display: flex; flex-direction: column; gap: .55rem; padding: 1.4rem; border: 1px solid var(--border-subtle); border-radius: 16px; background: rgba(148,163,184,.06); color: var(--text-muted); text-decoration: none; line-height: 1.55; }
+.blog-card strong { color: #fff; font-size: 1.1rem; line-height: 1.35; }
+.blog-card .blog-cat { color: var(--accent-cyan); font-size: .82rem; font-weight: 600; }
+.blog-card:hover, .blog-card:focus-visible { border-color: var(--accent-cyan); }
+.blog-sec { margin-bottom: 3rem; }
+.blog-sec h2, .blog-more h2 { font-size: 1.5rem; color: #fff; margin: 0 0 1.1rem; }
+.blog-more { max-width: 1000px; margin: 3.5rem auto 0; }
+.blog-more p, .blog-all { margin-top: 1.5rem; text-align: center; }
+.blog-about { border-top: 1px solid var(--border-subtle); }
+@media print { .blog-more { display: none; } }

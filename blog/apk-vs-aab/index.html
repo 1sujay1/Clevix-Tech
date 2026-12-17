@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APK vs AAB: What Is the Difference and Which One Do You Need?</title>
+  <meta name="description" content="APK and AAB explained in plain words: which file installs on a phone, which one Google Play wants, and what to ask your app developer for." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://clevixtech.com/blog/apk-vs-aab/" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
+  <meta property="og:title" content="APK vs AAB: What Is the Difference and Which One Do You Need?" />
+  <meta property="og:description" content="APK and AAB explained in plain words: which file installs on a phone, which one Google Play wants, and what to ask your app developer for." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://clevixtech.com/blog/apk-vs-aab/" />
+  <meta property="og:image" content="https://clevixtech.com/assets/img/logo-full.png" />
+  <meta property="og:site_name" content="Clevix Tech" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/components.css" />
+  <link rel="stylesheet" href="/assets/css/pages.css" />
+  <link rel="stylesheet" href="/assets/css/blog.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://clevixtech.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://clevixtech.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "APK vs AAB: What Is the Difference and Which One Do You Need?", "item": "https://clevixtech.com/blog/apk-vs-aab/"}]}, {"@type": "BlogPosting", "headline": "APK vs AAB: What Is the Difference and Which One Do You Need?", "description": "APK and AAB explained in plain words: which file installs on a phone, which one Google Play wants, and what to ask your app developer for.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "en-IN", "mainEntityOfPage": "https://clevixtech.com/blog/apk-vs-aab/", "image": "https://clevixtech.com/assets/img/logo-full.png", "author": {"@type": "Organization", "name": "Clevix Tech", "url": "https://clevixtech.com/", "logo": {"@type": "ImageObject", "url": "https://clevixtech.com/assets/img/logo-full.png"}}, "publisher": {"@type": "Organization", "name": "Clevix Tech", "url": "https://clevixtech.com/", "logo": {"@type": "ImageObject", "url": "https://clevixtech.com/assets/img/logo-full.png"}}}]}</script>
+  <script src="/assets/js/analytics.js" defer></script>
+  <meta name="copyright" content="Clevix Tech">
+  <script src="/assets/js/protect.js"></script>
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          <a href="/blog/">Blog</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">APK vs AAB: What Is the Difference and Which One Do You Need?</span>
+        </nav>
+        <span class="eyebrow">Mobile apps</span>
+        <h1>APK vs AAB: What Is the Difference and Which One Do You Need?</h1>
+        <p class="hero-subtitle">By the Clevix Tech team · 17 December 2026 · 2 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="legal-content blog-body">
+          <p>When your app is ready, your developer may send you two files with nearly the same name. One ends in .apk and the other in .aab. They are not interchangeable, and it helps to know which is which.</p>
+          <h2>The short answer</h2>
+          <ul><li>An <strong>APK</strong> is a finished app that can be installed on an Android phone.</li><li>An <strong>AAB</strong> (Android App Bundle) is a package for the store. It cannot be installed directly. Google Play uses it to make the right APK for each phone.</li></ul>
+          <h2>A simple comparison</h2>
+          <p>Think of a tailor. An APK is a stitched shirt in one size that is meant to fit everyone. An AAB is the cloth and the pattern. Google Play is the tailor that stitches the correct size for each customer.</p>
+          <p>Because of this, people who install from the Play Store usually download a smaller app. Their phone gets only the languages and screen images that it needs.</p>
+          <div class="blog-table"><table><thead><tr><th scope="col"></th><th scope="col">APK</th><th scope="col">AAB</th></tr></thead><tbody><tr><td>Installs directly on a phone</td><td>Yes</td><td>No</td></tr><tr><td>Needed for new apps on Google Play</td><td>No</td><td>Yes, since August 2021</td></tr><tr><td>Good for sharing a test version</td><td>Yes</td><td>No</td></tr><tr><td>One file for all phones</td><td>Often, so it is larger</td><td>Split by the store</td></tr></tbody></table></div>
+          <h2>Which one should you ask for?</h2>
+          <p>Ask for <strong>both</strong>, plus the source code. Use the APK to try the app on your own phone. Use the AAB to publish on Google Play. Keep the source code, because neither file can be turned back into a project that you can easily edit.</p>
+          <h2>Signing: the part that really matters</h2>
+          <p>Every Android app is signed with a digital key. It proves that an update comes from the same owner. For new apps, Google Play keeps the main signing key, and your developer signs uploads with a separate <strong>upload key</strong>.</p>
+          <p>If the upload key is lost, you can ask Google to reset it. If an older app never joined this system and its signing key is lost, Google cannot recover it. The app can then never be updated, and users have to install a new one.</p>
+          <p>So ask your developer three things:</p>
+          <ol><li>Is Play App Signing on?</li><li>Where is the upload key stored, and who has the password?</li><li>Is the app in my developer account, or in yours?</li></ol>
+          <p>The third answer should be "yours", meaning the business owner's.</p>
+          <h2>Is it safe to install an APK from a website?</h2>
+          <p>It depends on the source. An APK from outside the store has not gone through the store's checks. Install one only from the maker's own website, make sure the address is correct, and stop if the app asks for permissions that do not fit its purpose. Never install an APK that arrives in a message from a stranger. This is a common way to steal banking details.</p>
+          <p>Sources: <a href="https://developer.android.com/guide/app-bundle" target="_blank" rel="noopener noreferrer">Android App Bundle guide</a>, <a href="https://developer.android.com/studio/publish/app-signing" target="_blank" rel="noopener noreferrer">app signing guide</a>.</p>
+        </article>
+        <div class="blog-more"><h2>Read next</h2><div class="blog-grid"><a class="blog-card" href="/blog/publish-first-android-app-google-play/"><span class="blog-cat">Mobile apps</span><strong>Publishing Your First Android App on Google Play: What to Expect</strong><span>The steps, costs and waiting time for a first Google Play release, including the $25 fee, identity checks and the 12 testers for 14 days rule.</span></a><a class="blog-card" href="/blog/how-much-does-an-app-cost/"><span class="blog-cat">Mobile apps</span><strong>What Decides the Cost of a Mobile App? A Plain Guide</strong><span>Why one app costs a few thousand rupees and another costs lakhs: screens, logins, payments, admin panels and upkeep, with ways to spend less.</span></a><a class="blog-card" href="/blog/google-analytics-for-small-business/"><span class="blog-cat">Marketing</span><strong>Google Analytics for Small Businesses: Five Numbers Worth Checking</strong><span>Skip the confusing reports. Five Google Analytics numbers that help a small business, what each one tells you, and what to do when it changes.</span></a></div><p><a href="/blog/">All articles</a> · <a href="/contact/">Ask us a question</a></p></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="shared-footer"></div>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/components.js"></script>
+  <script src="/assets/js/cards-3d.js"></script>
+  <script src="/assets/js/popup.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

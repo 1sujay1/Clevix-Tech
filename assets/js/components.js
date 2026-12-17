@@ -36,6 +36,7 @@
             <a href="/vorquenta/" class="nav-link nav-link-product"><span class="product-status-dot"></span>Our Product</a>
             <a href="/services/" class="nav-link">Services</a>
             <a href="/pricing/" class="nav-link">Pricing</a>
+            <a href="/blog/" class="nav-link">Blog</a>
             <a href="https://edu.clevixtech.com/" class="nav-link">Learn</a>
             <a href="/about/" class="nav-link">About</a>
             <a href="/contact/" class="nav-link">Contact</a>
@@ -161,6 +162,7 @@
               <h4 class="footer-heading">Company</h4>
               <ul class="footer-links">
                 <li><a href="/about/">About Clevix Tech</a></li>
+                <li><a href="/blog/">Blog</a></li>
                 <li><a href="https://edu.clevixtech.com/">Clevix Ed: Free Learning</a></li>
                 <li><a href="/about/#values">Core Values</a></li>
                 <li><a href="/about/#process">Our Workflow</a></li>
