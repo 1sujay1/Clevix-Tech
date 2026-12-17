@@ -1724,3 +1724,9 @@ textarea.form-control {
     text-align: center;
   }
 }
+
+/* Seven menu items: keep them on one line on small laptops */
+@media (min-width: 993px) and (max-width: 1240px) {
+  .nav-menu { gap: 0.95rem; margin-right: 0.9rem; }
+  .nav-menu .nav-link { white-space: nowrap; font-size: 0.9rem; }
+}
